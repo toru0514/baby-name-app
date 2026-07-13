@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --base: #fdfbf7;
+  --ink: #3a352f;
+  --accent: #e0a96d;
+}
+
+html,
+body {
+  background-color: var(--base);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
+/* チップ選択 */
+.chip {
+  @apply inline-flex items-center rounded-full border px-4 py-2 text-sm transition-colors cursor-pointer select-none;
+  border-color: #e5ddd0;
+  background: #fff;
+}
+.chip:hover {
+  border-color: var(--accent);
+}
+.chip[data-active="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.card {
+  @apply rounded-2xl border bg-white p-5 shadow-sm transition-shadow;
+  border-color: #efe8dc;
+}
+.card:hover {
+  @apply shadow-md;
+}
+
+input[type="text"],
+textarea,
+select {
+  @apply w-full rounded-xl border px-4 py-3 text-base outline-none transition;
+  border-color: #e5ddd0;
+  background: #fff;
+}
+input[type="text"]:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(224, 169, 109, 0.15);
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full px-8 py-3.5 text-base font-medium text-white transition-transform;
+  background: linear-gradient(135deg, #e0a96d, #c98a4b);
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+}
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center rounded-full border px-5 py-2.5 text-sm transition-colors;
+  border-color: #e5ddd0;
+  background: #fff;
+}
+.btn-ghost:hover {
+  border-color: var(--accent);
+}
