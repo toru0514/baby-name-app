@@ -52,6 +52,15 @@ select {
   @apply w-full rounded-xl border px-4 py-3 text-base outline-none transition;
   border-color: #e5ddd0;
   background: #fff;
+  color: var(--ink);
+}
+select option {
+  color: var(--ink);
+  background: #fff;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #b3aa9c;
 }
 input[type="text"]:focus,
 textarea:focus,
