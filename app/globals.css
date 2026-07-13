@@ -47,6 +47,7 @@ body {
 }
 
 input[type="text"],
+input[type="password"],
 textarea,
 select {
   @apply w-full rounded-xl border px-4 py-3 text-base outline-none transition;
@@ -63,6 +64,7 @@ textarea::placeholder {
   color: #b3aa9c;
 }
 input[type="text"]:focus,
+input[type="password"]:focus,
 textarea:focus,
 select:focus {
   border-color: var(--accent);
